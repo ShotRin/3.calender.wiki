@@ -1,4 +1,4 @@
-## ArrayList
+
 ### ArrayList란
 - 배열과 같은 개념
 - 가변적 배열 사용가능  
